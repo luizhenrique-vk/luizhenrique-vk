@@ -20,7 +20,7 @@ Busco estágio em desenvolvimento back-end ou full stack. Inglês intermediario.
 
 ## Projeto em destaque
 
-### [Barbearia Manager](https://github.com/luizhenrique-vk/barbearia-manager)
+### [Barbearia Manager](https://github.com/luizhenrique-vk/barbearia-)
 
 Sistema web de gestão de barbearias com agendamento online, agenda dos barbeiros, controle de pagamentos e relatórios financeiros. Três perfis de acesso (cliente, barbeiro e administrador), autenticação com JWT, migrações versionadas e testes de integração.
 
